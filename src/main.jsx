@@ -3,7 +3,7 @@ import ReactDOM from "react-dom/client";
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
 
 import App from "./App";
-import MainPage from "./components/Page/MainPage";
+import MainPage from "./components/page/MainPage";
 import LoginPage from "./components/page/LoginPage";
 import RegisterPage from "./components/page/RegisterPage";
 
